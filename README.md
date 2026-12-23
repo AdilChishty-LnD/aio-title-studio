@@ -2,7 +2,7 @@
 
 Create branded AIO Learning & Development intro and outro videos in your browser. Type a course title, preview it, and export a finished MP4.
 
-**Open the tool:** https://<your-username>.github.io/aio-title-studio/
+**Open the tool:** https://adilchishty-lnd.github.io/aio-title-studio/
 
 ## Features
 
